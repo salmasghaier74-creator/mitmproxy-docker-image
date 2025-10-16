@@ -1,0 +1,14 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# VS Code
+.vscode/
+
+# Node (in case)
+node_modules/
+
+# Python (in case)
+__pycache__/
+*.pyc
